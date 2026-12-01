@@ -1,22 +1,11 @@
 ## Presentations for COMM1280 Final Data Project
 
-* This folder should contain the subfolders and files for your project presentation.
+### Initial presentation: `What Drives National Happiness.pdf`
 
-### Initial Presentation
+This presentation serves as the initial stage of this project. I was simply exploring ideas and hypotheses that I could adopt for the project. Some of the research questions I explored include how strongly income predicts life satisfaction, whether life expectancy matters more for happiness than income, and which regions sit above or below the income trend. I also identified candidate datasets to use for my analysis such as Our World in Data CSVs (WHR life satisfaction, World Bank GDP per capita, UN life expectancy), plus published life-event estimates from Clark et al. (2008). 
 
-* The presentation should have 3-5 slides that cover:
-  1. What is your research question and hypothesis?
-  2. What data are you using, how did you collect it and what are its dimensions?
-  3. What are your planned analyses and/or any initial findings.
+Initial findings that I found interesting included the fact that richer countries are happier, Costa Rica beats Ukraine by about 3 points, and widowhood causes the biggest drop in happiness but fades within 2–3 years.
 
-### Progress Update Presentation
+### Book report: `Data Discussion.pdf`
 
-* The presentation should have 5-8 slides that cover:
-  1. What is your research question and hypothesis?
-  2. What data did you use, how did you acquire and clean it and what are its dimensions?
-  3. What analyses did you carry out?
-  4. What are your key findings so far?
-  5. Next steps before final submission.
-
-
-* Update this README file to describe the presentations.
+This was for the data discussion assignment in the class. I decided to make it on the same topic as my final presentation since I was giving both presentations on the same day. It includes charts such as the world map of life satisfaction, income vs. satisfaction, life expectancy vs. satisfaction, and Google AI-overview screenshots for "why are South Americans happy", "why are North Americans happy" and "why are Africans not happy". Those Google searches are what got me looking at regions instead of single countries.
